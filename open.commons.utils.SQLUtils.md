@@ -16,10 +16,12 @@
             return tel;
         }
 
+        @ColumnDef(name = "name", type = String.class)
         public void setName(String name) {
             this.name = name;
         }
 
+        @ColumnDef(name = "tel", type = String.class)
         public void setTel(String tel) {
             this.tel = tel;
         }
