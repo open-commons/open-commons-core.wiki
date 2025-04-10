@@ -1,4 +1,4 @@
-# [open.commons.utils.SQLUtils](https://github.com/open-commons/open-commons-core/blob/2.1.0-SNAPSHOT/src/main/java/open/commons/utils/SQLUtils.java)
+# [open.commons.utils.SQLUtils](https://github.com/open-commons/open-commons-core/blob/2.1.0-SNAPSHOT/src/main/java/open/commons/core/utils/SQLUtils.java)
 
 테스트 클래스.
 ```java
